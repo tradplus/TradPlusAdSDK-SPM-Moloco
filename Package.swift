@@ -16,7 +16,7 @@ let package = Package(
     dependencies: [
         .package(
             url: "https://github.com/tradplus/TradPlusAdSDK-SPM.git",
-            .exact("15.18.0")
+            .exact("15.19.0")
         ),
         .package(
             url: "https://github.com/moloco/moloco-sdk-ios-spm",
@@ -36,8 +36,8 @@ let package = Package(
         ),
         .binaryTarget(
             name: "TPMolocoAdapter",
-            url: "https://github.com/tradplus/TradPlusAdSDK-SPM-Moloco/releases/download/15.18.0/TPMolocoAdapter-15.18.0.xcframework.zip",
-            checksum: "7f2997df670262f179e2f9f56c6c108dd4871d428f847bbb483bd95e37cd6257"
+            url: "https://github.com/tradplus/TradPlusAdSDK-SPM-Moloco/releases/download/15.19.0/TPMolocoAdapter-15.19.0.xcframework.zip",
+            checksum: "d098e9b378494de79842e24b9dc269bc1b6638bff6aef62bfaa4174c9827bf9c"
         ),
     ]
 )
